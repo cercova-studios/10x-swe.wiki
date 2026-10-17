@@ -1,8 +1,8 @@
 # Terminal agent plugins
 
 Independent engineering skills and knowledge tools for terminal agents. Start
-with [ARCHITECTURE.md](https://github.com/cercova-studios/terminal-agent-plugins/blob/main/ARCHITECTURE.md); this repository is source, not a personal
-knowledge backup. Existing skills and stores are never overwritten by setup.
+with [installation](#bootstrap-a-fresh-environment), then discover skills and
+compose tools for your task.
 
 ## Bootstrap a fresh environment
 
@@ -97,19 +97,9 @@ Kindle delivery and device configuration are intentionally excluded.
 
 ## Engineering skills
 
-`10x-swe` retains specialist guidance while tightening the common research,
-search, diagnosis, parallel-work and refactor routes. Relationships are conditional
-discovery hints. They grant no delegation, external-message or execution authority.
-See [the refresh report](https://github.com/cercova-studios/terminal-agent-plugins/wiki/10x-swe-refresh) and preserve upstream
-credits in each bundle. Optional MCP configuration is an example, never part of
-the source bootstrap.
+Use `skill-search` to find relevant engineering skills and workflows. Load selected
+SKILL.md entrypoints through your harness. Relationships help discovery; they do
+not authorize delegation or execution. Preserve upstream credits when adapting skills.
 
-Validation commands and recorded platform results are in [local acceptance](https://github.com/cercova-studios/terminal-agent-plugins/wiki/Local-acceptance).
-Hosted run evidence and CI fixes are recorded in
-[the CI report](https://github.com/cercova-studios/terminal-agent-plugins/wiki/Hosted-CI). Full native regression tests include EPUB
-packaging and require Pandoc; CI installs a checksum-pinned test copy separately
-from the default bootstrap.
-The [fresh-environment trial](https://github.com/cercova-studios/terminal-agent-plugins/wiki/Fresh-environment-trial) records onboarding fixes,
-public-CLI acceptance, existing-skill intake and explicit review/recovery checks.
-The [docs-only agent trial](https://github.com/cercova-studios/terminal-agent-plugins/wiki/Docs-only-agent-trial) covers a fresh agent
-preparing a real-session insight and stopping at validated review.
+MCP configuration is optional; inspect the [example](https://github.com/cercova-studios/terminal-agent-plugins/blob/main/plugins/10x-swe/examples/mcp.optional.json)
+before enabling servers.

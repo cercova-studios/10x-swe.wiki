@@ -1,6 +1,10 @@
-# Validation and onboarding
+# Development archive
 
-The reports retain all checks, reproduction commands, failures, fixes and limits.
+Historical plans, experiments, validation results and reproduction details. For
+normal usage, start with [Getting started](Getting-started).
+
+- [Ecosystem plan](Knowledge-ecosystem): deliverables, dependencies and completion criteria.
+- [10x-swe refresh](10x-swe-refresh): complete per-skill cleanup record.
 
 | Report | Scope |
 |---|---|

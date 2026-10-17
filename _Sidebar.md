@@ -1,11 +1,8 @@
 [Home](Home)
 
 - [Getting started](Getting-started)
-- [Ecosystem plan](Knowledge-ecosystem)
-- [Validation](Validation)
-  - [Local acceptance](Local-acceptance)
-  - [Hosted CI](Hosted-CI)
-  - [Fresh environment](Fresh-environment-trial)
-  - [Docs-only agent](Docs-only-agent-trial)
-- [10x-swe refresh](10x-swe-refresh)
 - [Platforms](Platforms)
+- [Architecture](https://github.com/cercova-studios/terminal-agent-plugins/blob/main/ARCHITECTURE.md)
+- [Session to insight](https://github.com/cercova-studios/terminal-agent-plugins/blob/main/plugins/knowledge/skills/source-insights/workflows/session-to-insight.md)
+
+[Development archive](Validation)
