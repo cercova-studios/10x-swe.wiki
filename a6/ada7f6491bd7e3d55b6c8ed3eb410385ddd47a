@@ -1,0 +1,33 @@
+Getting-started.md
+  s_e3121fbece1af6::t_e1fa73e044e5b5 22-23,108-109
+Implementation-history.md
+  s_467129469abcc4::t_efbb86e1968eba 1-328
+Platforms.md
+  s_e3121fbece1af6::t_d086addaa19c88 1,3,5-11,13-16,18-19,21
+Validation.md
+  s_e3121fbece1af6::t_e6581650e08d23 6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a6ada7f6491bd7e3d55b6c8ed3eb410385ddd47a",
+  "prompts": {},
+  "sessions": {
+    "s_467129469abcc4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a12d90-fe64-7f01-b322-0a76ac36ece9",
+        "model": "unknown"
+      },
+      "human_author": "Rohit Nair <6954311+rnair98@users.noreply.github.com>"
+    },
+    "s_e3121fbece1af6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a12d90-fe64-7f01-b322-0a76ac36ece9",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Rohit Nair <6954311+rnair98@users.noreply.github.com>"
+    }
+  }
+}
