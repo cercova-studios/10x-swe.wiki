@@ -2,6 +2,7 @@
 
 Independent tools, explicit records and human review. The repository contains runnable sources, offline setup, architecture and skill instructions. This wiki holds project plans, detailed validation history and design context.
 
+- [Getting started](Getting-started) — complete setup, intake and composition examples.
 - [Knowledge ecosystem plan](Knowledge-ecosystem) — completed deliverables, dependencies and acceptance criteria.
 - [Validation and onboarding](Validation) — full reports, reproduction commands, failures and limits.
 - [10x-swe refresh](10x-swe-refresh) — full per-skill cleanup record.

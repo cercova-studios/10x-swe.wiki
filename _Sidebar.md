@@ -1,5 +1,6 @@
 [Home](Home)
 
+- [Getting started](Getting-started)
 - [Ecosystem plan](Knowledge-ecosystem)
 - [Validation](Validation)
   - [Local acceptance](Local-acceptance)
