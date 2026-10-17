@@ -19,8 +19,8 @@ Choose the plugins you need. Build the CLI tools separately with the source boot
 Requires macOS or Linux/WSL, Python 3.11+, a Rust toolchain supporting edition 2024,
 Go 1.22+, and a C compiler. Linux also needs OpenSSL development headers and
 pkg-config. Network access is needed to download hash-locked build dependencies.
-Native Windows is unsupported. No cloud service or model is required for the
-default keyword profile.
+The default keyword profile runs locally. See [platform requirements](Platforms)
+for environment and optional tool dependencies.
 
 ```sh
 git clone https://github.com/cercova-studios/10x-swe.git
@@ -105,9 +105,8 @@ For a complete capture → analysis → review → publication → retrieval wal
 see [session-to-insight](https://github.com/cercova-studios/10x-swe/blob/main/plugins/knowledge/skills/source-insights/workflows/session-to-insight.md).
 It includes a shell-only path; installing Dagu is unnecessary for this workflow.
 
-Optional local neural models, connectors, media tools and EPUB/PDF prerequisites
-are described in [the knowledge plugin](https://github.com/cercova-studios/10x-swe/blob/main/plugins/knowledge/README.md). Personal
-Kindle delivery and device configuration are intentionally excluded.
+Local neural models, connectors, media tools and EPUB/PDF prerequisites
+are described in [the knowledge plugin](https://github.com/cercova-studios/10x-swe/blob/main/plugins/knowledge/README.md).
 
 ## Engineering skills
 

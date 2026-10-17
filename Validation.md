@@ -3,6 +3,7 @@
 Historical plans, experiments, validation results and reproduction details. For
 normal usage, start with [Getting started](Getting-started).
 
+- [Implementation history](Implementation-history): retired experiment, deployment and planning notes.
 - [Ecosystem plan](Knowledge-ecosystem): deliverables, dependencies and completion criteria.
 - [10x-swe refresh](10x-swe-refresh): complete per-skill cleanup record.
 
