@@ -1,4 +1,4 @@
-> Migrated in full from [docs/reports/10x-swe-refresh.json](https://github.com/cercova-studios/terminal-agent-plugins/blob/2d9b24410a4a6eed683a59cc10bdf1379ab15fbf/docs/reports/10x-swe-refresh.json). Historical results describe the revisions and checks named below; they are not a new validation run.
+> Migrated in full from [docs/reports/10x-swe-refresh.json](https://github.com/cercova-studios/10x-swe/blob/2d9b24410a4a6eed683a59cc10bdf1379ab15fbf/docs/reports/10x-swe-refresh.json). Historical results describe the revisions and checks named below; they are not a new validation run.
 
 # 10x-swe refresh
 

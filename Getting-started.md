@@ -1,8 +1,18 @@
-# Terminal agent plugins
+# 10x-swe
 
-Independent engineering skills and knowledge tools for terminal agents. Start
+A plugin marketplace for engineering skills and independent knowledge tools. Start
 with [installation](#bootstrap-a-fresh-environment), then discover skills and
 compose tools for your task.
+
+## Install plugins in Claude Code
+
+```sh
+claude plugin marketplace add cercova-studios/10x-swe
+claude plugin install 10x-swe@10x-swe
+claude plugin install knowledge@10x-swe
+```
+
+Choose the plugins you need. Build the CLI tools separately with the source bootstrap below.
 
 ## Bootstrap a fresh environment
 
@@ -13,8 +23,8 @@ Native Windows is unsupported. No cloud service or model is required for the
 default keyword profile.
 
 ```sh
-git clone https://github.com/cercova-studios/terminal-agent-plugins.git
-cd terminal-agent-plugins
+git clone https://github.com/cercova-studios/10x-swe.git
+cd 10x-swe
 ./knowledge plan
 ./knowledge setup
 ```
@@ -26,6 +36,10 @@ empty local libraries and a receipt. It does not edit profiles/global instructio
 index sessions, import bookmarks, publish insights, discover credentials or make AI
 requests. `./knowledge doctor` checks artifacts, tool entrypoints and graph freshness.
 Use `--prefix /absolute/new/path` on every command for an isolated environment.
+
+The default prefix is `~/.local/share/10x-swe/knowledge`, or
+`$XDG_DATA_HOME/10x-swe/knowledge`. Existing installations stay at their original
+paths; use their saved activation script.
 
 Interrupted setup retains diagnostic/build state and can be retried with the same
 source bytes. Rechecking a completed installation does not require build tools.
@@ -88,11 +102,11 @@ without publication. For review-only tasks, retain the recipe's review packet an
 stop before the publication commands; its digest is not approval.
 
 For a complete capture → analysis → review → publication → retrieval walkthrough,
-see [session-to-insight](https://github.com/cercova-studios/terminal-agent-plugins/blob/main/plugins/knowledge/skills/source-insights/workflows/session-to-insight.md).
+see [session-to-insight](https://github.com/cercova-studios/10x-swe/blob/main/plugins/knowledge/skills/source-insights/workflows/session-to-insight.md).
 It includes a shell-only path; installing Dagu is unnecessary for this workflow.
 
 Optional local neural models, connectors, media tools and EPUB/PDF prerequisites
-are described in [the knowledge plugin](https://github.com/cercova-studios/terminal-agent-plugins/blob/main/plugins/knowledge/README.md). Personal
+are described in [the knowledge plugin](https://github.com/cercova-studios/10x-swe/blob/main/plugins/knowledge/README.md). Personal
 Kindle delivery and device configuration are intentionally excluded.
 
 ## Engineering skills
@@ -101,5 +115,5 @@ Use `skill-search` to find relevant engineering skills and workflows. Load selec
 SKILL.md entrypoints through your harness. Relationships help discovery; they do
 not authorize delegation or execution. Preserve upstream credits when adapting skills.
 
-MCP configuration is optional; inspect the [example](https://github.com/cercova-studios/terminal-agent-plugins/blob/main/plugins/10x-swe/examples/mcp.optional.json)
+MCP configuration is optional; inspect the [example](https://github.com/cercova-studios/10x-swe/blob/main/plugins/10x-swe/examples/mcp.optional.json)
 before enabling servers.

@@ -1,4 +1,4 @@
-> Migrated in full from [docs/reports/docs-only-agent.md](https://github.com/cercova-studios/terminal-agent-plugins/blob/2d9b24410a4a6eed683a59cc10bdf1379ab15fbf/docs/reports/docs-only-agent.md). Historical results describe the revisions and checks named below; they are not a new validation run.
+> Migrated in full from [docs/reports/docs-only-agent.md](https://github.com/cercova-studios/10x-swe/blob/2d9b24410a4a6eed683a59cc10bdf1379ab15fbf/docs/reports/docs-only-agent.md). Historical results describe the revisions and checks named below; they are not a new validation run.
 
 # Docs-only fresh-agent trial — 2026-10-17
 
@@ -89,7 +89,7 @@ read-only CLI; no companion producer, model or private index is required.
 
 ## Hosted integration
 
-The [Linux/macOS run](https://github.com/cercova-studios/terminal-agent-plugins/actions/runs/39070041946)
+The [Linux/macOS run](https://github.com/cercova-studios/10x-swe/actions/runs/39070041946)
 completed successfully at `0fa385d875bb3bd1280399b6354762867e2510f0`.
 Both job conclusions and logs were inspected on 2026-10-17. Each platform passed
 fresh source setup, repeat setup, eight bootstrap/review tests, the installed

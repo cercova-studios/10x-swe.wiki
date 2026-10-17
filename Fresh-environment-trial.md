@@ -1,4 +1,4 @@
-> Migrated in full from [docs/reports/fresh-agent.md](https://github.com/cercova-studios/terminal-agent-plugins/blob/2d9b24410a4a6eed683a59cc10bdf1379ab15fbf/docs/reports/fresh-agent.md). Historical results describe the revisions and checks named below; they are not a new validation run.
+> Migrated in full from [docs/reports/fresh-agent.md](https://github.com/cercova-studios/10x-swe/blob/2d9b24410a4a6eed683a59cc10bdf1379ab15fbf/docs/reports/fresh-agent.md). Historical results describe the revisions and checks named below; they are not a new validation run.
 
 # Fresh-environment onboarding — 2026-10-17
 
@@ -79,7 +79,7 @@ mapping relative filenames to content SHA256, excluding build/bytecode caches:
 
 ## Hosted validation
 
-The [Linux/macOS run](https://github.com/cercova-studios/terminal-agent-plugins/actions/runs/39067448060)
+The [Linux/macOS run](https://github.com/cercova-studios/10x-swe/actions/runs/39067448060)
 completed successfully on the published fixes at
 `42c31bf57ba0c6eba7cb14af61119998e7800e4f`. Both job conclusions and logs were
 checked on 2026-10-17. Each job built into an absent prefix containing spaces.

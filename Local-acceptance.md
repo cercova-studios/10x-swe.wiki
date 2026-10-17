@@ -1,11 +1,11 @@
-> Migrated in full from [docs/reports/acceptance.md](https://github.com/cercova-studios/terminal-agent-plugins/blob/2d9b24410a4a6eed683a59cc10bdf1379ab15fbf/docs/reports/acceptance.md). Historical results describe the revisions and checks named below; they are not a new validation run.
+> Migrated in full from [docs/reports/acceptance.md](https://github.com/cercova-studios/10x-swe/blob/2d9b24410a4a6eed683a59cc10bdf1379ab15fbf/docs/reports/acceptance.md). Historical results describe the revisions and checks named below; they are not a new validation run.
 
 # Portable knowledge acceptance — 2026-10-14
 
 Implemented in an isolated clone; the pre-existing dirty checkout, installed global
 skills/tools, personal libraries and website were not modified. This report records
 local acceptance before publication. The package and CI repair were subsequently
-committed and pushed; see [hosted validation](https://github.com/cercova-studios/terminal-agent-plugins/wiki/Hosted-CI) for the successful
+committed and pushed; see [hosted validation](https://github.com/cercova-studios/10x-swe/wiki/Hosted-CI) for the successful
 Linux/macOS run and tested revision.
 
 ## Delivered behavior
@@ -93,7 +93,7 @@ not an installation being edited concurrently.
 
 - Linux/WSL execution was unverified locally: the existing Podman socket refused
   connection. Subsequent hosted Linux and macOS checks passed as recorded in
-  [hosted validation](https://github.com/cercova-studios/terminal-agent-plugins/wiki/Hosted-CI); WSL remains untested. Native Windows is
+  [hosted validation](https://github.com/cercova-studios/10x-swe/wiki/Hosted-CI); WSL remains untested. Native Windows is
   unsupported. The actions use their documented [checkout](https://github.com/actions/checkout/tree/v4),
   [Python](https://github.com/actions/setup-python/tree/v5) and [Go](https://github.com/actions/setup-go/tree/v5) inputs.
 - The optional bkd neural-retrieval and disposable-PostgreSQL tests were not run.

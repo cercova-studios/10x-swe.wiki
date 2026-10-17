@@ -1,4 +1,4 @@
-> Migrated in full from [docs/plans/knowledge-ecosystem.md](https://github.com/cercova-studios/terminal-agent-plugins/blob/2d9b24410a4a6eed683a59cc10bdf1379ab15fbf/docs/plans/knowledge-ecosystem.md). Historical results describe the revisions and checks named below; they are not a new validation run.
+> Migrated in full from [docs/plans/knowledge-ecosystem.md](https://github.com/cercova-studios/10x-swe/blob/2d9b24410a4a6eed683a59cc10bdf1379ab15fbf/docs/plans/knowledge-ecosystem.md). Historical results describe the revisions and checks named below; they are not a new validation run.
 
 # Reproducible knowledge ecosystem and 10x-swe refresh
 
@@ -17,8 +17,8 @@ bootstrap the independent tools already implemented and reuse their protocols.
 ## Completion
 
 K1–K5 are complete for the portable keyword profile. Local macOS acceptance and
-hosted Linux/macOS CI passed. See [local acceptance](https://github.com/cercova-studios/terminal-agent-plugins/wiki/Local-acceptance) and
-[hosted validation](https://github.com/cercova-studios/terminal-agent-plugins/wiki/Hosted-CI) for exact checks, the initial failures
+hosted Linux/macOS CI passed. See [local acceptance](https://github.com/cercova-studios/10x-swe/wiki/Local-acceptance) and
+[hosted validation](https://github.com/cercova-studios/10x-swe/wiki/Hosted-CI) for exact checks, the initial failures
 and remaining optional/platform limits. The seven
 core-route cleanup retains specialist bundles and removes the retired ambient
 directory/credential-wrapper assumptions. Kindle delivery stays excluded.

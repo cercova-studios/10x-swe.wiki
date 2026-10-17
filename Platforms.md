@@ -10,6 +10,6 @@ The source bootstrap targets macOS and Linux. Hosted acceptance covers macOS arm
 - Python runtime and compiled executable paths assume Unix layout (`bin/python`, executables without `.exe`).
 - CI uses Bash and has only Linux/macOS jobs.
 
-See the current [bootstrap](https://github.com/cercova-studios/terminal-agent-plugins/blob/main/plugins/knowledge/bootstrap.py), [launcher](https://github.com/cercova-studios/terminal-agent-plugins/blob/main/plugins/knowledge/launch.py), and [CI](https://github.com/cercova-studios/terminal-agent-plugins/blob/main/.github/workflows/portable.yml).
+See the current [bootstrap](https://github.com/cercova-studios/10x-swe/blob/main/plugins/knowledge/bootstrap.py), [launcher](https://github.com/cercova-studios/10x-swe/blob/main/plugins/knowledge/launch.py), and [CI](https://github.com/cercova-studios/10x-swe/blob/main/.github/workflows/portable.yml).
 
 Native support would require platform-specific locking and launchers, runtime/executable path handling, shell-appropriate activation, and Windows acceptance for setup/retries, intake, pipes and review recovery. Removing the OS guard alone is insufficient. Individual tool compatibility needs its own verification; it is not established by the package's Linux/macOS results.
