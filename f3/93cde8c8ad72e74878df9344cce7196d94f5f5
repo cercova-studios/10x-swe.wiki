@@ -1,0 +1,37 @@
+10x-swe-refresh.md
+  s_467129469abcc4::t_da2cc55a3bf74f 1-49
+Docs-only-agent-trial.md
+  s_467129469abcc4::t_8e14dfa5898ed6 1-109
+Fresh-environment-trial.md
+  s_467129469abcc4::t_9c25cd4f563f16 1-108
+Home.md
+  s_467129469abcc4::t_208eb8c8f382f3 3,5-8,10-22
+Hosted-CI.md
+  s_467129469abcc4::t_7dd94d699afe65 1-48
+Knowledge-ecosystem.md
+  s_467129469abcc4::t_edcd489a65262d 1-24
+Local-acceptance.md
+  s_467129469abcc4::t_5b0d6982ece841 1-112
+Platforms.md
+  s_467129469abcc4::t_c34c31d263c243 1-15
+Validation.md
+  s_467129469abcc4::t_6738679d9d597a 1-14
+_Sidebar.md
+  s_467129469abcc4::t_b4aed336a84188 1-10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f393cde8c8ad72e74878df9344cce7196d94f5f5",
+  "prompts": {},
+  "sessions": {
+    "s_467129469abcc4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a12d90-fe64-7f01-b322-0a76ac36ece9",
+        "model": "unknown"
+      },
+      "human_author": "Rohit Nair <6954311+rnair98@users.noreply.github.com>"
+    }
+  }
+}
