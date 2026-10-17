@@ -1,0 +1,23 @@
+Getting-started.md
+  s_467129469abcc4::t_26b207c9186f59 1-115
+Home.md
+  s_467129469abcc4::t_b7ebef2dbb563d 5
+_Sidebar.md
+  s_467129469abcc4::t_844e9028b8c0da 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d9ab3e67e6a3f9da4aaaac3a3986a20f0294f7f0",
+  "prompts": {},
+  "sessions": {
+    "s_467129469abcc4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a12d90-fe64-7f01-b322-0a76ac36ece9",
+        "model": "unknown"
+      },
+      "human_author": "Rohit Nair <6954311+rnair98@users.noreply.github.com>"
+    }
+  }
+}
