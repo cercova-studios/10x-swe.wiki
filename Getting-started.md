@@ -14,6 +14,17 @@ claude plugin install knowledge@10x-swe
 
 Choose the plugins you need. Build the CLI tools separately with the source bootstrap below.
 
+## Run tools in a recoverable playground
+
+Use a local Linux microVM with Nix-pinned tools and host-held checkpoints. The
+[human and agent startup guide](https://github.com/cercova-studios/10x-swe/blob/main/playgrounds/README.md)
+covers one-time host setup, interactive shells, commands and pipes, copied projects,
+read-only references, writable host shares, rewind, review and teardown.
+
+Requires Python 3.11+ and Docker Sandboxes 0.48.0 on a supported macOS or Linux
+host. Development dependencies are installed inside the guest. Use the workstation
+bootstrap below when you want the tools installed directly on the host.
+
 ## Bootstrap a fresh environment
 
 Requires macOS or Linux/WSL, Python 3.11+, a Rust toolchain supporting edition 2024,
