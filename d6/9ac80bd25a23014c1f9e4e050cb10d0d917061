@@ -1,0 +1,28 @@
+Getting-started.md
+  s_6d0f66475f425a::t_a648acdd206846 17-27
+Home.md
+  s_6d0f66475f425a::t_a648acdd206846 10
+Playground-validation.md
+  s_6d0f66475f425a::t_a648acdd206846 1-23,25-26,37-62,69-220
+  s_6d0f66475f425a::t_a2129136ba9f2a 24,27-36
+  s_6d0f66475f425a::t_8b0652b1701b55 63-68
+Validation.md
+  s_6d0f66475f425a::t_a648acdd206846 12
+  s_6d0f66475f425a::t_a2129136ba9f2a 18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d69ac80bd25a23014c1f9e4e050cb10d0d917061",
+  "prompts": {},
+  "sessions": {
+    "s_6d0f66475f425a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a14ca1-c9c8-73d1-9c68-12f0e64f3b81",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Rohit Nair <6954311+rnair98@users.noreply.github.com>"
+    }
+  }
+}
