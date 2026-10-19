@@ -3,7 +3,98 @@
 For setup and commands, use the [human and agent guide](https://github.com/cercova-studios/10x-swe/blob/main/playgrounds/README.md).
 This page records implementation evidence, recovery experiments and coverage limits.
 
-## Published implementation
+## Microsandbox replacement (2026-10-19)
+
+The replacement uses Microsandbox 0.7.8. [Commit 12441d8](https://github.com/cercova-studios/10x-swe/commit/12441d84a8a292fcc94f47bc98877cbefd9b52e2)
+publishes it on `main`. The native microVM results below were collected on macOS
+27.0.1, Apple Silicon, before rebasing onto the newer marketplace changes.
+The integrated tree passed 129 local host tests, distribution hygiene, generated
+adapter checks and plugin validation. Hosted checks cover the published commit
+separately from the native microVM experiments.
+
+The host installer verifies the release archive against `playgrounds/runtime.json`,
+installs the binary and kernel library privately, and records individual file
+hashes. First installation, repeat verification and the normal host doctor command
+passed. The pinned public OCI image also downloaded with an empty home and Docker
+configuration. Local execution selects the local backend and a separate client
+home/configuration; no account setup is part of this workflow.
+
+The Nix lock and independent CLI sources remain unchanged. Setup uses strict hostname
+rules with TLS inspection, stops the download-enabled guest, then cold-restores
+its disk with deny-all networking before importing workspace data. The host mount
+archive, leases, restore journal and publication review remain outside the guest.
+Only explicitly requested shares are exported; the former runtime's required
+writable primary share has been removed.
+
+### Executed recovery checks
+
+- A fresh public `playground up` completed Nix installation, locked environment
+  construction, compilation of every knowledge tool, the stopped-disk handoff to
+  an offline guest, and all guest readiness checks.
+- The full host suite passed 51 tests. Source-distribution hygiene, shell syntax
+  and whitespace checks passed. Installer tests reject a wrong archive hash and
+  changed installed files; network-policy tests reject drift before starting a guest.
+- The destructive guest acceptance test deleted the workspace, tool launchers,
+  profile link and workflow state. Rewind restored Git staged/unstaged content,
+  ignored/untracked files, executable mode, a relative link, committed SQLite WAL
+  data and workflow state.
+- The restored guest ran session-search → cited source-insights review,
+  skill-search + bkd record search, and distiller → source-insights preparation.
+  The destination insight library remained absent. Text, all-byte binary streams,
+  literal argv and exit status passed through the microVM boundary.
+- The final fresh environment passed the destructive guest test again, including
+  direct TCP denial as both the ordinary guest user and guest root.
+- A second runtime with an initially empty image cache restored the exported
+  checkpoint offline. The source VM and cached base image were not needed.
+- Real read-only mounts resisted ordinary, root and root-remount writes. An
+  external reference symlink did not expose an unselected host file. A hardlink
+  could not cross the read-only/writable grant boundary.
+- The guest deleted two writable host trees and guest data, then introduced an
+  escaping symlink and FIFO. One rewind restored host contents/metadata, Git
+  staging, committed SQLite WAL data and guest files.
+- Terminating the host process between directory renames left one mount replaced
+  and one missing. Execution refused the pending restore. Explicit `recover`
+  restored every original tree and the exact previous active VM identity.
+- Guest and mount review packets remained `pending-human-review`; the launcher
+  performed no publication. Completed test VMs were removed and review/checkpoint
+  evidence was retained.
+
+The final guest review archive has SHA-256
+`b0b0ab35d5e88101a73bfa84c360810705e28a9fc783adedaaa985175cef436d`.
+The mount review archive has SHA-256
+`049621e57d059faa70a34e660472870f18ad9125351d786836255428c0f27e6b`.
+Both remain pending review. The installed host runtime was retained; disposable
+VMs and redundant runtime caches were removed. Publishing the implementation and
+these validation notes does not publish the retained insight review packets.
+
+### Runtime integration findings
+
+Strict hostname rules reject opaque HTTPS. Bootstrap therefore enables TLS
+inspection and uses the guest trust bundle for Nix downloads rather than relaxing
+the allowlist. `--disk-only` applies to full snapshots; passing it for a cold
+archive fails, so cold restores omit it. macOS Unix sockets require a short runtime
+directory, independently of checkpoint storage. Reserved VM identities whose
+creation failed are skipped when stopping existing owned writers.
+
+State/checkpoint contracts use version 2 and reject the former runtime's state
+without modifying it. Checkpoint restore does not invoke tools in a damaged guest.
+The runtime remains beta. These tests establish the listed recovery behavior,
+not a complete hypervisor or filesystem-broker security audit. Other host writers
+must still pause during checkpoint, rewind and review. The native Linux runner
+remains parked; no runner or native Linux VM was provisioned for this replacement.
+
+### Hosted publication checks
+
+[Playground host contracts](https://github.com/cercova-studios/10x-swe/actions/runs/39197963584)
+passed on Linux and macOS at `12441d84a8a292fcc94f47bc98877cbefd9b52e2`.
+Each platform ran all 39 playground tests and shell syntax checks. These are host
+orchestration and filesystem checks; they do not start microVMs on the runners.
+
+[Plugin validation and minimum Rust version](https://github.com/cercova-studios/10x-swe/actions/runs/39197967663)
+also passed at the same commit: canonical manifests, generated adapters, skill
+contracts, selector tests and locked builds with Rust 1.88.0.
+
+## Original published implementation
 
 [Commit 02d15bf](https://github.com/cercova-studios/10x-swe/commit/02d15bfb85d9779688f8840fb0bd90d81d4509bc)
 adds the independent host-side `playground` launcher, locked Nix environment,
