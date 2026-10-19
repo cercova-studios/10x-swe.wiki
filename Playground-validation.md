@@ -94,6 +94,14 @@ orchestration and filesystem checks; they do not start microVMs on the runners.
 also passed at the same commit: canonical manifests, generated adapters, skill
 contracts, selector tests and locked builds with Rust 1.88.0.
 
+[Portable knowledge tools](https://github.com/cercova-studios/10x-swe/actions/runs/39197965796)
+passed on Linux and macOS at the same commit. Both jobs completed fresh and repeat
+source setup, independent pipes, read-only intake, citation/review gates, distribution
+and graph checks, EPUB prerequisites, Rust regressions, and Go tests/vet. Each
+platform passed 148 Rust tests; three optional fixtures remained ignored as
+configured and are not counted as passes. No CI failures required repair.
+The native Linux microVM runner remains parked.
+
 ## Original published implementation
 
 [Commit 02d15bf](https://github.com/cercova-studios/10x-swe/commit/02d15bfb85d9779688f8840fb0bd90d81d4509bc)
