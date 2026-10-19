@@ -1,0 +1,19 @@
+Playground-validation.md
+  s_6d0f66475f425a::t_a009a9c226d7f6 97-104
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "50a8c400adab4b9fb3d9b8d9779743006024d31a",
+  "prompts": {},
+  "sessions": {
+    "s_6d0f66475f425a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a14ca1-c9c8-73d1-9c68-12f0e64f3b81",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Rohit Nair <6954311+rnair98@users.noreply.github.com>"
+    }
+  }
+}
