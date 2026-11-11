@@ -1,7 +1,7 @@
 # Platform requirements
 
 Build the tools on macOS or Linux. On Windows, use the Linux environment in WSL.
-`./knowledge` is a POSIX shell script. Python 3.11+ is still required to compile and run the tools.
+`./knowledge` is a POSIX shell script. `plan` and `doctor` do not run Python. Setup creates the source-insights runtime with `python3 -m venv` at that step, which needs Python 3.11+.
 
 | Dependency | Requirement | Install |
 |---|---|---|
