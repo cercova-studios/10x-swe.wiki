@@ -28,11 +28,12 @@ bootstrap below when you want the tools installed directly on the host.
 
 ## Bootstrap a fresh environment
 
-Requires macOS or Linux/WSL, Python 3.11+, a Rust toolchain supporting edition 2024,
-Go 1.22+, and a C compiler. Linux also needs OpenSSL development headers and
-pkg-config. Network access is needed to download hash-locked build dependencies.
+Requires macOS or Linux/WSL, Python 3.11+, Rust 1.88+ via [rustup](https://rustup.rs),
+Go 1.22+ from [go.dev/dl](https://go.dev/dl/), and a C compiler. Linux also needs
+OpenSSL development headers and pkg-config. Network access is needed to download
+hash-locked build dependencies. Setup needs at least 3 GiB free on the prefix.
 The default keyword profile runs locally. See [platform requirements](Platforms)
-for environment and optional tool dependencies.
+for the `fix` commands `./knowledge plan` prints when a compiler is missing.
 
 ```sh
 git clone https://github.com/cercova-studios/10x-swe.git
