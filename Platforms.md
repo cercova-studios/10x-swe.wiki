@@ -1,6 +1,7 @@
 # Platform requirements
 
 Build the tools on macOS or Linux. On Windows, use the Linux environment in WSL.
+`./knowledge` is a POSIX shell script. Python 3.11+ is still required to compile and run the tools.
 
 | Dependency | Requirement | Install |
 |---|---|---|
